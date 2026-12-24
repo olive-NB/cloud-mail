@@ -182,7 +182,7 @@ const en = {
     autoRefresh: 'Auto refresh',
     autoRefreshDesc: 'Push new mail in real time',
     sendEmail: 'Send email',
-    resendToken: 'Resend token',
+    resendToken: 'Brevo / Resend token',
     cloudflareEmailSending: 'Cloudflare email sending',
     blackList: 'Blocklist',
     autoClean: 'Auto cleanup',

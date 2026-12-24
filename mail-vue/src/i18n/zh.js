@@ -182,7 +182,7 @@ const zh = {
     autoRefresh: '自动刷新',
     autoRefreshDesc: '有新邮件时实时推送',
     sendEmail: '邮件发送',
-    resendToken: 'Resend Token',
+    resendToken: 'Brevo / Resend Token',
     cloudflareEmailSending: 'Cloudflare 邮件发送',
     blackList: '邮件黑名单',
     autoClean: '自动清理',
