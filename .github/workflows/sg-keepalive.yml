@@ -1,0 +1,10 @@
+name: sg-keepalive
+on:
+  schedule:
+    - cron: '0 */12 * * *'
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl -s -o /dev/null -w '%{http_code}' https://acre-request-pest-cayman.trycloudflare.com/ || true
